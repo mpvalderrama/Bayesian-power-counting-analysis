@@ -1,6 +1,6 @@
 Set of programs for analyzing power counting in nuclear EFT from a Bayesian point of view.
 
-They depends on the gsl libraries. In Debian 13.7 the relevant packages can be installed with
+They depend on the gsl libraries. In Debian 13.7 the relevant packages can be installed with
 
 ```bash
 $ sudo apt-get install gsl-bin libsgl28 libgsl-dev 
