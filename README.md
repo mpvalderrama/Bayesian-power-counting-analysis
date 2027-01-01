@@ -17,8 +17,8 @@ codes are my own.
 
 To build the program simply type $ make ps_fit_3P0 and then run $ ./ps-fit-3P0 ; the output is the file
 log-MW-over-W.plot which is the log-Bayes preference for modified Weinberg over Weinberg. The first column
-is the maximum cutoff consider, while the second, third and fourth are the "share-cbar", "last correction"
-and "naturalness-only" criteria from the aforementioned preprint.
+is the maximum cutoff over which one marginalizes, while the second, third and fourth columns are
+the "share-cbar", "last correction" and "naturalness-only" criteria from the aforementioned preprint.
 
 This is work in progress and unfortunately the repository does not come with proper documentation
 for the moment.
